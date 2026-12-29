@@ -97,6 +97,7 @@ const blok={
 main:a=>`<section class="ruang sisip" data-main="${a}"></section>`,
 tiga:a=>`<section class="tiga">${a.map(x=>`<div><h3>${aman(x[0])}</h3><p>${aman(x[1])}</p></div>`).join('')}</section>`,
 kisi:a=>`<section class="kisi">${a.map(x=>`<figure class="${x[1]}"><img src="i/${x[0]}.jpg" alt="${aman(x[2])}" loading="lazy"></figure>`).join('')}</section>`,
+pasang:a=>`<section class="pasang">${a.map(x=>`<figure style="flex:${x[1]/x[2]}"><img src="i/${x[0]}.jpg" width="${x[1]}" height="${x[2]}" alt="${aman(x[3])}" loading="lazy"></figure>`).join('')}</section>`,
 angka:a=>`<section class="angka">${a.map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')}</section>`,
 catat:a=>`<p class="catat">${a}</p>`,
 motion:a=>`<section data-motion="${a.join()}"></section>`};

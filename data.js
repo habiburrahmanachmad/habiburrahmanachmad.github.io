@@ -6,7 +6,9 @@ const PROYEK=[
  ['main','stretch'],
  ['tiga',[['Tantangan','KARADA sudah dikenal lewat Seitai. Karada Stretch perlu tampil sebagai layanan baru yang lebih aktif, tanpa kehilangan hubungan dengan merek induknya.'],['Pendekatan','Biru dan kuning dibawa ke teaser, konten peluncuran, seragam, hingga storefront.'],['Seragam front desk','Lengkung kuning dari jersey pindah ke sisi pinggang, sehingga terapis dan front desk terbaca sebagai satu tim.']]],
  ['motion',['stretch']],
- ['kisi',[['siluet','','Siluet peregangan dari teaser'],['stkv','s3','Key visual Karada Stretch'],['fd','s3','Seragam front desk'],['storefront','asli','Rancangan storefront']]]]},
+ ['kisi',[['siluet','','Siluet peregangan dari teaser']]],
+ ['pasang',[['stkv',1500,1875,'Key visual Karada Stretch'],['fd',966,1688,'Seragam front desk']]],
+ ['kisi',[['storefront','asli','Rancangan storefront']]]]},
 {id:'natur-e',n:'Natur-E',c:'#2a8a45',t:'#fff',b:1,s:'Menghadirkan tampilan yang bersih dan minimalis, agar Natur-E terepresentasikan secara tepat di setiap kanal komunikasinya.',peran:'Graphic Designer, PT Kana Cipta Media',th:'2022–2023',isi:[
  ['tiga',[['Tantangan','Beragam jenis produk perlu tampil dengan identitas yang sama kuat, sambil terus hadir setiap hari di media sosial.'],['Pendekatan','Pesan utama dijaga agar cepat tertangkap dan karakter Natur-E yang bersih tetap terasa di setiap format.']]],
  ['kisi',[['z8','','Billboard Natur-E'],['ne9','s3',''],['ne2','s3','']]],
