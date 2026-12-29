@@ -16,7 +16,9 @@ const PROYEK=[
  ['kisi',[['ne14','',''],['ne15','s4','Motion presentasi di ruang rapat'],['ne13','s2','']]]]},
 {id:'house-kari',n:'House Kari',c:'#b3131b',t:'#fff',b:1,s:'Membuat kari Jepang terasa dekat dengan dapur sehari-hari.',peran:'Graphic Designer, PT Kana Cipta Media',th:'2022–2024',isi:[
  ['tiga',[['Tantangan','House Kari ala Jepang perlu tampil menarik sekaligus informatif, agar konsumen terdorong mencoba memasaknya.'],['Pendekatan','Key visual minimalis yang memadukan vektor dan foto manusia dijaga konsisten di feed, reels, YouTube, website, dan iklan banner.'],['Japanese Curry Boost Energy','Acara promosi dan demo masak bertema olahraga. Tenda, backdrop, kubus, dan undangan digital dirancang dalam satu tampilan.']]],
- ['kisi',[['z4','',''],['z6','s3',''],['z12','s3',''],['z26','s4','Tenda acara'],['z24','s2',''],['z23','s3','Backdrop'],['z25','s3','']]]]},
+ ['kisi',[['z4','',''],['z6','s3',''],['z12','s3','']]],
+ ['padu',[['z26','Tenda acara'],['z24','Kubus acara','50% 50%']]],
+ ['kisi',[['z23','s3','Backdrop'],['z25','s3','']]]]},
 {id:'kampanye',n:'Kampanye KARADA',c:'#ff5c35',t:'#2a0b02',b:2,pos:'14% 50%',s:'Satu pesan promo, dirancang ulang untuk setiap layar tempatnya tayang.',peran:'Konsep, motion graphic, dan penyuntingan',th:'2025–2026',lp:'kampanye',isi:[
  ['main','kampanye'],
  ['tiga',[['Iklan berbayar','Hampir semua video promo tayang sebagai iklan berbayar.'],['Dua orientasi','Versi horizontal untuk layar TV, versi vertikal untuk ponsel.'],['Peluncuran website','Tampilan produk digital diubah menjadi cerita berdurasi 43 detik.']]],
@@ -61,7 +63,7 @@ const PROYEK=[
  ['kisi',[['z31','','Poster kereta'],['z29','s4','Halte'],['z32','s2','']]]]},
 {id:'johnsons',n:'Johnson’s Baby',c:'#9fe0d8',t:'#0c3b3a',b:5,s:'Kemasan hadiah yang menyampaikan kelembutan sebelum kotaknya dibuka.',peran:'Freelance Graphic Designer, BERT’s',th:'2024',isi:[
  ['tiga',[['Pendekatan','Desain kemasan menonjolkan kelengkapan produk dan momen memberi hadiah, lalu dikerjakan sampai pola potong yang siap diproduksi.']]],
- ['kisi',[['z68','s4','Hasil jadi'],['z69','s2 polos','Pola potong kemasan']]]]},
+ ['kisi',[['z68','t3 dekat','Hasil jadi'],['z69','t3','Pola potong kemasan']]]]},
 {id:'listerine-kenvue',n:'Listerine, Kenvue',c:'#0b6370',t:'#fff',b:5,s:'Menerjemahkan brief merek global menjadi materi yang jelas untuk pasar Indonesia.',peran:'Freelance Graphic Designer, BERT’s',th:'2024',isi:[
  ['tiga',[['Lingkup','Konten Listerine serta visual kampanye Neutrogena dan Aveeno Baby dikembangkan untuk e-commerce dan media sosial.']]],
  ['kisi',[['z34','s3 pas','Neutrogena'],['z35','s3 pas','Aveeno Baby'],['z36','pas','Kampanye Kenvue 12.12']]]]},
